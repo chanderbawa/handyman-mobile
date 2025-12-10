@@ -1,0 +1,30 @@
+{
+  "name": "Flutter Development",
+  "image": "ghcr.io/cirruslabs/flutter:stable",
+  
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dart-code.dart-code",
+        "dart-code.flutter",
+        "alexisvt.flutter-snippets",
+        "nash.awesome-flutter-snippets"
+      ],
+      "settings": {
+        "dart.flutterSdkPath": "/sdks/flutter",
+        "dart.previewFlutterUiGuides": true,
+        "dart.previewFlutterUiGuidesCustomTracking": true
+      }
+    }
+  },
+
+  "forwardPorts": [3000, 8000, 5432, 6379],
+  
+  "postCreateCommand": "flutter pub get",
+  
+  "remoteUser": "root",
+  
+  "mounts": [
+    "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached"
+  ]
+}
