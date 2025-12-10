@@ -2,9 +2,10 @@ import 'package:flutter/foundation.dart';
 
 class Environment {
   // Set this to your deployed backend URL
+  // After Railway deployment, update this with your Railway domain
   static const String productionApiUrl = String.fromEnvironment(
     'API_URL',
-    defaultValue: 'https://your-app.onrender.com/api/v1', // Update after deployment
+    defaultValue: 'https://handyman-backend-production.up.railway.app/api/v1', // Update with your Railway URL
   );
 
   // API Base URL - automatically configured based on platform
